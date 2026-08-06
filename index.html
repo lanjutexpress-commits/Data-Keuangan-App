@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Aplikasi Keuangan Perusahaan</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon-192.png">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2563eb">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <style>
+    html, body { margin: 0; padding: 0; height: 100%; background: #f4f6f8; }
+    iframe { border: none; width: 100%; height: 100vh; display: block; }
+  </style>
+</head>
+<body>
+  <!--
+    GANTI URL DI BAWAH INI dengan URL exec Apps Script kamu sendiri,
+    contoh: https://script.google.com/macros/s/AKfycbXXXXXXXXXXXX/exec
+  -->
+  <iframe src="https://script.google.com/macros/s/AKfycbzliaeMjHZEFOxTAw4nh2Hwh_BwH7r_ihbwAy4lYGTThQFhrmIppNiEeevK1OSycQqGuw/exec"
+          title="Aplikasi Keuangan Perusahaan"
+          allow="clipboard-write"></iframe>
+
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('sw.js');
+      });
+    }
+  </script>
+</body>
+</html>
